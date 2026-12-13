@@ -1,0 +1,233 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 280" width="900" height="280" role="img" aria-label="What I Create — Animation, VRChat Avatars, VFX &amp; Shaders, Unity Tools">
+  <defs>
+    <style><![CDATA[
+      @keyframes floatSlow {
+        0%, 100% { transform: translateY(0px); }
+        50%      { transform: translateY(-4px); }
+      }
+      @keyframes fallMini {
+        0%   { transform: translateY(-20px); opacity: 0; }
+        15%  { opacity: 0.55; }
+        85%  { opacity: 0.45; }
+        100% { transform: translateY(295px); opacity: 0; }
+      }
+      @keyframes rotMini {
+        0%   { transform: rotate(0deg); }
+        100% { transform: rotate(360deg); }
+      }
+      @keyframes twk {
+        0%, 100% { opacity: 0.2; transform: scale(0.5); }
+        50%      { opacity: 0.95; transform: scale(1.1); }
+      }
+      @keyframes miniEq1 { 0%,100% { transform: scaleY(0.35); } 50% { transform: scaleY(1); } }
+      @keyframes miniEq2 { 0%,100% { transform: scaleY(0.85); } 50% { transform: scaleY(0.3); } }
+      @keyframes miniEq3 { 0%,100% { transform: scaleY(0.45); } 50% { transform: scaleY(0.95); } }
+
+      .card-title {
+        font-family: 'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif;
+        font-weight: 700;
+        font-size: 16.5px;
+        fill: #faf5ff;
+        letter-spacing: 0.3px;
+      }
+      .card-body {
+        font-family: 'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif;
+        font-weight: 400;
+        font-size: 13px;
+        fill: #d8c6f2;
+      }
+      .card-tag {
+        font-family: 'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif;
+        font-weight: 600;
+        font-size: 10.5px;
+        fill: #f0abfc;
+        letter-spacing: 0.8px;
+      }
+      .f-mini { animation: fallMini 11s linear infinite; }
+      .r-mini { animation: rotMini 7s linear infinite; }
+      .ic-float { animation: floatSlow 3.4s ease-in-out infinite; }
+      .sp-c { animation: twk 3s ease-in-out infinite; }
+      .mbar { transform-box: fill-box; transform-origin: bottom center; }
+      .mb1 { animation: miniEq1 1.2s ease-in-out infinite; }
+      .mb2 { animation: miniEq2 1.05s ease-in-out -0.3s infinite; }
+      .mb3 { animation: miniEq3 1.35s ease-in-out -0.6s infinite; }
+    ]]></style>
+
+    <linearGradient id="panelBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#110524"/>
+      <stop offset="100%" stop-color="#1d093b"/>
+    </linearGradient>
+
+    <linearGradient id="panelBorder1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#ec4899" stop-opacity="0.55"/>
+    </linearGradient>
+
+    <linearGradient id="panelBorder2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e879f9" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0.55"/>
+    </linearGradient>
+
+    <linearGradient id="iconBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b0764"/>
+      <stop offset="100%" stop-color="#6b21a8"/>
+    </linearGradient>
+
+    <linearGradient id="accentPill" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4c1d95" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#86198f" stop-opacity="0.55"/>
+    </linearGradient>
+
+    <filter id="cardGlow" x="-15%" y="-20%" width="130%" height="140%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <clipPath id="outerClip">
+      <rect x="0" y="0" width="900" height="280" rx="16"/>
+    </clipPath>
+
+    <g id="tinyDiamond">
+      <polygon points="-4,-6 4,-6 7,-1.5 0,7.5 -7,-1.5" fill="#e9d5ff" fill-opacity="0.32" stroke="#f5d0fe" stroke-width="0.9"/>
+      <line x1="-7" y1="-1.5" x2="7" y2="-1.5" stroke="#ffffff" stroke-opacity="0.8" stroke-width="0.7"/>
+    </g>
+
+    <g id="tinyStar">
+      <path d="M0,-6 C0.6,-1.4 1.4,-0.6 6,0 C1.4,0.6 0.6,1.4 0,6 C-0.6,1.4 -1.4,0.6 -6,0 C-1.4,-0.6 -0.6,-1.4 0,-6 Z" fill="#ffffff"/>
+    </g>
+  </defs>
+
+  <g clip-path="url(#outerClip)">
+    <!-- Subtle falling micro-diamonds drifting behind/between cards -->
+    <g transform="translate(450, 0)">
+      <g class="f-mini" style="animation-duration: 10s; animation-delay: -2s;"><g class="r-mini"><use href="#tinyDiamond"/></g></g>
+    </g>
+    <g transform="translate(442, 0)">
+      <g class="f-mini" style="animation-duration: 12.5s; animation-delay: -7.5s;"><g class="r-mini" style="animation-duration: 9s;"><use href="#tinyDiamond" transform="scale(0.8)"/></g></g>
+    </g>
+
+    <!-- ═══════════════ CARD 1: ANIMATION & MOTION (Top-Left) ═══════════════ -->
+    <g transform="translate(8, 8)">
+      <rect x="0" y="0" width="432" height="124" rx="16" fill="url(#panelBg)" stroke="url(#panelBorder1)" stroke-width="1.5"/>
+      <rect x="1" y="1" width="430" height="3" rx="1.5" fill="url(#panelBorder1)" opacity="0.55"/>
+
+      <!-- Icon Box -->
+      <rect x="18" y="20" width="46" height="46" rx="12" fill="url(#iconBg)" stroke="#c084fc" stroke-opacity="0.55" stroke-width="1.2"/>
+      <!-- Animated keyframe diamond icon -->
+      <g transform="translate(41, 43)" filter="url(#cardGlow)">
+        <g class="ic-float">
+          <path d="M-11,5 C-5,-9 5,-9 11,5" fill="none" stroke="#f0abfc" stroke-width="2" stroke-linecap="round"/>
+          <polygon points="0,-10 5,-5 0,0 -5,-5" fill="#ffffff"/>
+          <circle cx="-11" cy="5" r="2.6" fill="#c084fc"/>
+          <circle cx="11" cy="5" r="2.6" fill="#f472b6"/>
+        </g>
+      </g>
+
+      <text x="78" y="39" class="card-title">Animation &amp; Motion</text>
+      <text x="78" y="61" class="card-body">Smooth custom animations, expressive loops,</text>
+      <text x="78" y="79" class="card-body">fluid timing &amp; character movement for VRChat.</text>
+
+      <!-- Tag pills -->
+      <rect x="78" y="92" width="88" height="20" rx="10" fill="url(#accentPill)" stroke="#c084fc" stroke-opacity="0.35"/>
+      <text x="122" y="105.5" text-anchor="middle" class="card-tag">KEYFRAMES</text>
+      <rect x="174" y="92" width="100" height="20" rx="10" fill="url(#accentPill)" stroke="#c084fc" stroke-opacity="0.35"/>
+      <text x="224" y="105.5" text-anchor="middle" class="card-tag">FX LAYERS</text>
+      <rect x="282" y="92" width="82" height="20" rx="10" fill="url(#accentPill)" stroke="#c084fc" stroke-opacity="0.35"/>
+      <text x="323" y="105.5" text-anchor="middle" class="card-tag">TIMELINE</text>
+
+      <g transform="translate(408, 22)"><use href="#tinyStar" class="sp-c" style="animation-delay: -0.4s;"/></g>
+    </g>
+
+    <!-- ═══════════════ CARD 2: VRCHAT AVATARS (Top-Right) ═══════════════ -->
+    <g transform="translate(460, 8)">
+      <rect x="0" y="0" width="432" height="124" rx="16" fill="url(#panelBg)" stroke="url(#panelBorder2)" stroke-width="1.5"/>
+      <rect x="1" y="1" width="430" height="3" rx="1.5" fill="url(#panelBorder2)" opacity="0.55"/>
+
+      <!-- Icon Box -->
+      <rect x="18" y="20" width="46" height="46" rx="12" fill="url(#iconBg)" stroke="#e879f9" stroke-opacity="0.55" stroke-width="1.2"/>
+      <!-- Glowing faceted diamond icon -->
+      <g transform="translate(41, 43)" filter="url(#cardGlow)">
+        <g class="ic-float" style="animation-delay: -0.8s;">
+          <polygon points="-6,-9 6,-9 11,-2 0,11 -11,-2" fill="#e879f9" fill-opacity="0.4" stroke="#ffffff" stroke-width="1.3" stroke-linejoin="round"/>
+          <line x1="-11" y1="-2" x2="11" y2="-2" stroke="#ffffff" stroke-width="1"/>
+          <polyline points="-6,-9 -3,-2 0,11 3,-2 6,-9" fill="none" stroke="#f5d0fe" stroke-width="0.9"/>
+        </g>
+      </g>
+
+      <text x="78" y="39" class="card-title">Custom VRChat Avatars</text>
+      <text x="78" y="61" class="card-body">Turning ideas into unique avatars packed with</text>
+      <text x="78" y="79" class="card-body">tiny details, toggles &amp; personality that feel alive.</text>
+
+      <rect x="78" y="92" width="90" height="20" rx="10" fill="url(#accentPill)" stroke="#e879f9" stroke-opacity="0.35"/>
+      <text x="123" y="105.5" text-anchor="middle" class="card-tag">AVATARS</text>
+      <rect x="176" y="92" width="96" height="20" rx="10" fill="url(#accentPill)" stroke="#e879f9" stroke-opacity="0.35"/>
+      <text x="224" y="105.5" text-anchor="middle" class="card-tag">TEXTURES</text>
+      <rect x="280" y="92" width="94" height="20" rx="10" fill="url(#accentPill)" stroke="#e879f9" stroke-opacity="0.35"/>
+      <text x="327" y="105.5" text-anchor="middle" class="card-tag">SDK 3.0</text>
+
+      <g transform="translate(408, 22)"><use href="#tinyStar" class="sp-c" style="animation-delay: -1.4s;"/></g>
+    </g>
+
+    <!-- ═══════════════ CARD 3: VFX, SFX & SHADERS (Bottom-Left) ═══════════════ -->
+    <g transform="translate(8, 148)">
+      <rect x="0" y="0" width="432" height="124" rx="16" fill="url(#panelBg)" stroke="url(#panelBorder2)" stroke-width="1.5"/>
+      <rect x="1" y="1" width="430" height="3" rx="1.5" fill="url(#panelBorder2)" opacity="0.55"/>
+
+      <!-- Icon Box -->
+      <rect x="18" y="20" width="46" height="46" rx="12" fill="url(#iconBg)" stroke="#e879f9" stroke-opacity="0.55" stroke-width="1.2"/>
+      <!-- Animated mini AudioLink bars icon (origin-safe) -->
+      <g transform="translate(27, 56)" filter="url(#cardGlow)">
+        <g transform="translate(0, 0)"><rect class="mb1" x="0" y="-18" width="5" height="18" rx="2" fill="#a855f7"/></g>
+        <g transform="translate(8, 0)"><rect class="mb2" x="0" y="-22" width="5" height="22" rx="2" fill="#d946ef"/></g>
+        <g transform="translate(16, 0)"><rect class="mb3" x="0" y="-19" width="5" height="19" rx="2" fill="#ec4899"/></g>
+        <g transform="translate(24, 0)"><rect class="mb1" x="0" y="-16" width="5" height="16" rx="2" fill="#f472b6"/></g>
+      </g>
+
+      <text x="78" y="39" class="card-title">VFX, SFX &amp; Shaders</text>
+      <text x="78" y="61" class="card-body">AudioLink reactive visuals, glowing shaders,</text>
+      <text x="78" y="79" class="card-body">particles, post-effects &amp; crisp audio polish.</text>
+
+      <rect x="78" y="92" width="96" height="20" rx="10" fill="url(#accentPill)" stroke="#e879f9" stroke-opacity="0.35"/>
+      <text x="126" y="105.5" text-anchor="middle" class="card-tag">AUDIOLINK</text>
+      <rect x="182" y="92" width="84" height="20" rx="10" fill="url(#accentPill)" stroke="#e879f9" stroke-opacity="0.35"/>
+      <text x="224" y="105.5" text-anchor="middle" class="card-tag">SHADERS</text>
+      <rect x="274" y="92" width="92" height="20" rx="10" fill="url(#accentPill)" stroke="#e879f9" stroke-opacity="0.35"/>
+      <text x="320" y="105.5" text-anchor="middle" class="card-tag">VFX / SFX</text>
+
+      <g transform="translate(408, 22)"><use href="#tinyStar" class="sp-c" style="animation-delay: -2.1s;"/></g>
+    </g>
+
+    <!-- ═══════════════ CARD 4: UNITY TOOLS (Bottom-Right) ═══════════════ -->
+    <g transform="translate(460, 148)">
+      <rect x="0" y="0" width="432" height="124" rx="16" fill="url(#panelBg)" stroke="url(#panelBorder1)" stroke-width="1.5"/>
+      <rect x="1" y="1" width="430" height="3" rx="1.5" fill="url(#panelBorder1)" opacity="0.55"/>
+
+      <!-- Icon Box -->
+      <rect x="18" y="20" width="46" height="46" rx="12" fill="url(#iconBg)" stroke="#c084fc" stroke-opacity="0.55" stroke-width="1.2"/>
+      <!-- Sparkling prism/cube Unity tool icon -->
+      <g transform="translate(41, 43)" filter="url(#cardGlow)">
+        <g class="ic-float" style="animation-delay: -1.5s;">
+          <polygon points="0,-11 10,-5.5 10,5.5 0,11 -10,5.5 -10,-5.5" fill="#a855f7" fill-opacity="0.35" stroke="#ffffff" stroke-width="1.3" stroke-linejoin="round"/>
+          <polyline points="-10,-5.5 0,0 10,-5.5" fill="none" stroke="#f5d0fe" stroke-width="1.1"/>
+          <line x1="0" y1="0" x2="0" y2="11" stroke="#f5d0fe" stroke-width="1.1"/>
+        </g>
+      </g>
+
+      <text x="78" y="39" class="card-title">Unity Tools &amp; Workflow</text>
+      <text x="78" y="61" class="card-body">Custom Unity Editor tools, AudioLink utilities</text>
+      <text x="78" y="79" class="card-body">&amp; creator automation built with Kawaii Studio.</text>
+
+      <rect x="78" y="92" width="76" height="20" rx="10" fill="url(#accentPill)" stroke="#c084fc" stroke-opacity="0.35"/>
+      <text x="116" y="105.5" text-anchor="middle" class="card-tag">UNITY</text>
+      <rect x="162" y="92" width="58" height="20" rx="10" fill="url(#accentPill)" stroke="#c084fc" stroke-opacity="0.35"/>
+      <text x="191" y="105.5" text-anchor="middle" class="card-tag">C#</text>
+      <rect x="228" y="92" width="128" height="20" rx="10" fill="url(#accentPill)" stroke="#c084fc" stroke-opacity="0.35"/>
+      <text x="292" y="105.5" text-anchor="middle" class="card-tag">KAWAII STUDIO</text>
+
+      <g transform="translate(408, 22)"><use href="#tinyStar" class="sp-c" style="animation-delay: -0.9s;"/></g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 108" width="900" height="108" role="img" aria-label="ω I Ł Ł I Footer">
+  <defs>
+    <style><![CDATA[
+      @keyframes fFall {
+        0%   { transform: translateY(-22px); opacity: 0; }
+        18%  { opacity: 0.9; }
+        82%  { opacity: 0.85; }
+        100% { transform: translateY(130px); opacity: 0; }
+      }
+      @keyframes fSpin {
+        0%   { transform: rotate(0deg); }
+        100% { transform: rotate(360deg); }
+      }
+      @keyframes fTwk {
+        0%, 100% { opacity: 0.2; transform: scale(0.45); }
+        50%      { opacity: 1; transform: scale(1.15); }
+      }
+      .ff { animation: fFall 6.8s linear infinite; }
+      .fs { animation: fSpin 5.5s linear infinite; }
+      .ft { animation: fTwk 2.6s ease-in-out infinite; }
+      .ftext {
+        font-family: 'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif;
+        font-weight: 700;
+        letter-spacing: 3.5px;
+      }
+      .fsub {
+        font-family: 'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif;
+        font-weight: 500;
+        letter-spacing: 1.4px;
+      }
+    ]]></style>
+
+    <linearGradient id="fBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090314"/>
+      <stop offset="50%" stop-color="#1b0738"/>
+      <stop offset="100%" stop-color="#0b0318"/>
+    </linearGradient>
+
+    <linearGradient id="fBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7c3aed"/>
+      <stop offset="50%" stop-color="#e879f9"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+
+    <radialGradient id="fAura" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#c026d3" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#090314" stop-opacity="0"/>
+    </radialGradient>
+
+    <filter id="fGlow" x="-20%" y="-30%" width="140%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <clipPath id="fClip">
+      <rect x="6" y="6" width="888" height="96" rx="18"/>
+    </clipPath>
+
+    <g id="fDiamond">
+      <polygon points="-5,-7.5 5,-7.5 9.5,-2 0,9.5 -9.5,-2" fill="#f3e8ff" fill-opacity="0.35" stroke="#ffffff" stroke-width="1" stroke-linejoin="round"/>
+      <line x1="-9.5" y1="-2" x2="9.5" y2="-2" stroke="#ffffff" stroke-width="0.8"/>
+      <polyline points="-5,-7.5 -2.5,-2 0,9.5 2.5,-2 5,-7.5" fill="none" stroke="#f5d0fe" stroke-width="0.75"/>
+    </g>
+
+    <g id="fStar">
+      <path d="M0,-7 C0.7,-1.6 1.6,-0.7 7,0 C1.6,0.7 0.7,1.6 0,7 C-0.7,1.6 -1.6,0.7 -7,0 C-1.6,-0.7 -0.7,-1.6 0,-7 Z" fill="#ffffff"/>
+    </g>
+  </defs>
+
+  <g clip-path="url(#fClip)">
+    <rect x="6" y="6" width="888" height="96" fill="url(#fBg)"/>
+    <rect x="6" y="6" width="888" height="96" fill="url(#fAura)"/>
+
+    <!-- Falling diamonds across footer -->
+    <g transform="translate(88, 0)"><g class="ff" style="animation-duration: 6.4s; animation-delay: -1.2s;"><g class="fs"><use href="#fDiamond" transform="scale(0.85)"/></g></g></g>
+    <g transform="translate(196, 0)"><g class="ff" style="animation-duration: 7.5s; animation-delay: -4.1s;"><g class="fs" style="animation-duration: 6.8s;"><use href="#fDiamond" transform="scale(0.68)"/></g></g></g>
+    <g transform="translate(310, 0)"><g class="ff" style="animation-duration: 6.9s; animation-delay: -2.6s;"><g class="fs"><use href="#fDiamond" transform="scale(0.76)"/></g></g></g>
+    <g transform="translate(592, 0)"><g class="ff" style="animation-duration: 7.2s; animation-delay: -5.3s;"><g class="fs" style="animation-duration: 6.2s;"><use href="#fDiamond" transform="scale(0.82)"/></g></g></g>
+    <g transform="translate(715, 0)"><g class="ff" style="animation-duration: 6.6s; animation-delay: -0.7s;"><g class="fs"><use href="#fDiamond" transform="scale(0.7)"/></g></g></g>
+    <g transform="translate(822, 0)"><g class="ff" style="animation-duration: 7.8s; animation-delay: -3.5s;"><g class="fs" style="animation-duration: 5.9s;"><use href="#fDiamond" transform="scale(0.9)"/></g></g></g>
+
+    <!-- Sparkles -->
+    <g transform="translate(142, 42) scale(0.85)"><use href="#fStar" class="ft" style="animation-delay: -0.5s;"/></g>
+    <g transform="translate(262, 74) scale(0.65)"><use href="#fStar" class="ft" style="animation-delay: -1.6s;"/></g>
+    <g transform="translate(648, 34) scale(0.8)"><use href="#fStar" class="ft" style="animation-delay: -0.9s;"/></g>
+    <g transform="translate(768, 70) scale(0.9)"><use href="#fStar" class="ft" style="animation-delay: -1.9s;"/></g>
+
+    <!-- Centered neon text -->
+    <text x="450" y="52" text-anchor="middle" font-size="20" fill="#faf5ff" filter="url(#fGlow)" class="ftext">✦  ω I Ł Ł I  ✦</text>
+    <text x="450" y="76" text-anchor="middle" font-size="12" fill="#e9d5ff" opacity="0.88" class="fsub">Thanks for visiting · Crafted in dark violet &amp; crystal light</text>
+  </g>
+
+  <rect x="6" y="6" width="888" height="96" rx="18" fill="none" stroke="url(#fBorder)" stroke-width="1.8" filter="url(#fGlow)"/>
+</svg>

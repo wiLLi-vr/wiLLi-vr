@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 112" width="900" height="112" role="img" aria-label="Tools &amp; Creative Stack">
+  <defs>
+    <style><![CDATA[
+      @keyframes starTwk {
+        0%, 100% { opacity: 0.25; transform: scale(0.55); }
+        50%      { opacity: 1; transform: scale(1.1); }
+      }
+      .t-head {
+        font-family: 'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif;
+        font-weight: 700;
+        font-size: 12px;
+        fill: #e9d5ff;
+        letter-spacing: 3px;
+      }
+      .chip-txt {
+        font-family: 'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif;
+        font-weight: 600;
+        font-size: 13px;
+        fill: #faf5ff;
+        letter-spacing: 0.25px;
+      }
+      .tw { animation: starTwk 2.8s ease-in-out infinite; }
+    ]]></style>
+    <linearGradient id="tBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#110524"/>
+      <stop offset="100%" stop-color="#1e093d"/>
+    </linearGradient>
+    <linearGradient id="tStroke" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9333ea" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#e879f9" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.75"/>
+    </linearGradient>
+    <linearGradient id="chipBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#220b45"/>
+      <stop offset="100%" stop-color="#351166"/>
+    </linearGradient>
+    <g id="dotDiam">
+      <polygon points="0,-4.8 4,0 0,4.8 -4,0" fill="#e879f9"/>
+    </g>
+    <g id="dotPink">
+      <polygon points="0,-4.8 4,0 0,4.8 -4,0" fill="#f472b6"/>
+    </g>
+    <g id="tStar">
+      <path d="M0,-5.5 C0.5,-1.3 1.3,-0.5 5.5,0 C1.3,0.5 0.5,1.3 0,5.5 C-0.5,1.3 -1.3,0.5 -5.5,0 C-1.3,-0.5 -0.5,-1.3 0,-5.5 Z" fill="#ffffff"/>
+    </g>
+  </defs>
+
+  <rect x="8" y="6" width="884" height="100" rx="16" fill="url(#tBg)" stroke="url(#tStroke)" stroke-width="1.4"/>
+
+  <!-- Section Title -->
+  <text x="450" y="31" text-anchor="middle" class="t-head">✦   TOOLS  &amp;  CREATIVE  STACK   ✦</text>
+  <g transform="translate(278, 27) scale(0.8)"><use href="#tStar" class="tw"/></g>
+  <g transform="translate(622, 27) scale(0.8)"><use href="#tStar" class="tw" style="animation-delay: -1.4s;"/></g>
+
+  <!-- Centered Row of 8 Dark-Purple Neon Chips (total width = 840, offset x = 30) -->
+  <g transform="translate(30, 49)">
+    <!-- Unity (0..82) -->
+    <rect x="0" y="0" width="82" height="36" rx="10" fill="url(#chipBg)" stroke="#a855f7" stroke-opacity="0.58" stroke-width="1.1"/>
+    <use href="#dotDiam" transform="translate(16, 18)"/>
+    <text x="49" y="22.5" text-anchor="middle" class="chip-txt">Unity</text>
+
+    <!-- Blender (92..188) -->
+    <rect x="92" y="0" width="96" height="36" rx="10" fill="url(#chipBg)" stroke="#c084fc" stroke-opacity="0.58" stroke-width="1.1"/>
+    <use href="#dotPink" transform="translate(108, 18)"/>
+    <text x="148" y="22.5" text-anchor="middle" class="chip-txt">Blender</text>
+
+    <!-- VRChat (198..292) -->
+    <rect x="198" y="0" width="94" height="36" rx="10" fill="url(#chipBg)" stroke="#e879f9" stroke-opacity="0.58" stroke-width="1.1"/>
+    <use href="#dotDiam" transform="translate(214, 18)"/>
+    <text x="253" y="22.5" text-anchor="middle" class="chip-txt">VRChat</text>
+
+    <!-- AudioLink (302..410) -->
+    <rect x="302" y="0" width="108" height="36" rx="10" fill="url(#chipBg)" stroke="#f472b6" stroke-opacity="0.58" stroke-width="1.1"/>
+    <use href="#dotPink" transform="translate(318, 18)"/>
+    <text x="364" y="22.5" text-anchor="middle" class="chip-txt">AudioLink</text>
+
+    <!-- Shaders (420..518) -->
+    <rect x="420" y="0" width="98" height="36" rx="10" fill="url(#chipBg)" stroke="#e879f9" stroke-opacity="0.58" stroke-width="1.1"/>
+    <use href="#dotDiam" transform="translate(436, 18)"/>
+    <text x="477" y="22.5" text-anchor="middle" class="chip-txt">Shaders</text>
+
+    <!-- C# (528..590) -->
+    <rect x="528" y="0" width="62" height="36" rx="10" fill="url(#chipBg)" stroke="#c084fc" stroke-opacity="0.58" stroke-width="1.1"/>
+    <use href="#dotPink" transform="translate(544, 18)"/>
+    <text x="567" y="22.5" text-anchor="middle" class="chip-txt">C#</text>
+
+    <!-- After Effects (600..720) -->
+    <rect x="600" y="0" width="120" height="36" rx="10" fill="url(#chipBg)" stroke="#a855f7" stroke-opacity="0.58" stroke-width="1.1"/>
+    <use href="#dotDiam" transform="translate(616, 18)"/>
+    <text x="668" y="22.5" text-anchor="middle" class="chip-txt">After Effects</text>
+
+    <!-- Photoshop (730..840) -->
+    <rect x="730" y="0" width="110" height="36" rx="10" fill="url(#chipBg)" stroke="#e879f9" stroke-opacity="0.58" stroke-width="1.1"/>
+    <use href="#dotPink" transform="translate(746, 18)"/>
+    <text x="793" y="22.5" text-anchor="middle" class="chip-txt">Photoshop</text>
+  </g>
+</svg>

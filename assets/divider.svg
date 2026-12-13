@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 36" width="900" height="36" role="presentation">
+  <defs>
+    <style><![CDATA[
+      @keyframes pulseDiamond {
+        0%, 100% { transform: scale(0.92); opacity: 0.85; }
+        50%      { transform: scale(1.12); opacity: 1; }
+      }
+      @keyframes twinkleS {
+        0%, 100% { transform: scale(0.5); opacity: 0.25; }
+        50%      { transform: scale(1.15); opacity: 1; }
+      }
+      .c-pulse { animation: pulseDiamond 3.2s ease-in-out infinite; }
+      .s1 { animation: twinkleS 2.6s ease-in-out infinite; }
+      .s2 { animation: twinkleS 2.6s ease-in-out -1.3s infinite; }
+    ]]></style>
+    <linearGradient id="lineL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0"/>
+      <stop offset="55%" stop-color="#a855f7" stop-opacity="0.78"/>
+      <stop offset="100%" stop-color="#f472b6" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="lineR" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f472b6" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#a855f7" stop-opacity="0.78"/>
+      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="dGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Glowing violet-pink horizontal beams -->
+  <rect x="24" y="17" width="388" height="2" rx="1" fill="url(#lineL)" filter="url(#dGlow)"/>
+  <rect x="488" y="17" width="388" height="2" rx="1" fill="url(#lineR)" filter="url(#dGlow)"/>
+
+  <!-- Side sparkles -->
+  <g transform="translate(422, 18)">
+    <path class="s1" d="M0,-6 C0.7,-1.5 1.5,-0.7 6,0 C1.5,0.7 0.7,1.5 0,6 C-0.7,1.5 -1.5,0.7 -6,0 C-1.5,-0.7 -0.7,-1.5 0,-6 Z" fill="#f5d0fe"/>
+  </g>
+  <g transform="translate(478, 18)">
+    <path class="s2" d="M0,-6 C0.7,-1.5 1.5,-0.7 6,0 C1.5,0.7 0.7,1.5 0,6 C-0.7,1.5 -1.5,0.7 -6,0 C-1.5,-0.7 -0.7,-1.5 0,-6 Z" fill="#f5d0fe"/>
+  </g>
+
+  <!-- Center pulsing faceted diamond -->
+  <g transform="translate(450, 18)" filter="url(#dGlow)">
+    <g class="c-pulse">
+      <polygon points="-6,-9 6,-9 11,-2 0,11 -11,-2" fill="#e879f9" fill-opacity="0.45" stroke="#ffffff" stroke-width="1.2" stroke-linejoin="round"/>
+      <line x1="-11" y1="-2" x2="11" y2="-2" stroke="#ffffff" stroke-width="0.9"/>
+      <polyline points="-6,-9 -3.5,-2 0,11 3.5,-2 6,-9" fill="none" stroke="#f5d0fe" stroke-width="0.85"/>
+    </g>
+  </g>
+</svg>

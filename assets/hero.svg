@@ -1,0 +1,391 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300" role="img" aria-label="ω I Ł Ł I — Animator &amp; VRChat Creator">
+  <defs>
+    <style><![CDATA[
+      @keyframes fallSlow {
+        0%   { transform: translateY(-42px); opacity: 0; }
+        10%  { opacity: 0.92; }
+        88%  { opacity: 0.85; }
+        100% { transform: translateY(345px); opacity: 0; }
+      }
+      @keyframes fallMid {
+        0%   { transform: translateY(-38px); opacity: 0; }
+        12%  { opacity: 0.96; }
+        86%  { opacity: 0.88; }
+        100% { transform: translateY(340px); opacity: 0; }
+      }
+      @keyframes fallFast {
+        0%   { transform: translateY(-34px); opacity: 0; }
+        14%  { opacity: 0.8; }
+        84%  { opacity: 0.72; }
+        100% { transform: translateY(336px); opacity: 0; }
+      }
+      @keyframes swayCW {
+        0%   { transform: translateX(0px) rotate(0deg); }
+        25%  { transform: translateX(8px) rotate(90deg); }
+        50%  { transform: translateX(0px) rotate(180deg); }
+        75%  { transform: translateX(-8px) rotate(270deg); }
+        100% { transform: translateX(0px) rotate(360deg); }
+      }
+      @keyframes swayCCW {
+        0%   { transform: translateX(0px) rotate(0deg); }
+        25%  { transform: translateX(-7px) rotate(-90deg); }
+        50%  { transform: translateX(0px) rotate(-180deg); }
+        75%  { transform: translateX(7px) rotate(-270deg); }
+        100% { transform: translateX(0px) rotate(-360deg); }
+      }
+      @keyframes twinkle {
+        0%, 100% { opacity: 0.14; transform: scale(0.42); }
+        50%      { opacity: 1; transform: scale(1.18); }
+      }
+      @keyframes auraPulse {
+        0%, 100% { opacity: 0.58; }
+        50%      { opacity: 0.95; }
+      }
+      @keyframes pawGlow {
+        0%, 100% { opacity: 0.34; }
+        50%      { opacity: 0.78; }
+      }
+      @keyframes eq1 { 0%,100% { transform: scaleY(0.28); } 45% { transform: scaleY(0.96); } 75% { transform: scaleY(0.42); } }
+      @keyframes eq2 { 0%,100% { transform: scaleY(0.56); } 35% { transform: scaleY(0.22); } 68% { transform: scaleY(1.0); } }
+      @keyframes eq3 { 0%,100% { transform: scaleY(0.36); } 50% { transform: scaleY(0.9); }  80% { transform: scaleY(0.3); } }
+      @keyframes eq4 { 0%,100% { transform: scaleY(0.72); } 40% { transform: scaleY(0.32); } 72% { transform: scaleY(0.98); } }
+      @keyframes eq5 { 0%,100% { transform: scaleY(0.42); } 30% { transform: scaleY(0.92); } 65% { transform: scaleY(0.26); } }
+      @keyframes titleShimmer {
+        0%, 100% { opacity: 0.92; }
+        50%      { opacity: 1; }
+      }
+
+      .d-fall { animation-iteration-count: infinite; animation-timing-function: linear; }
+      .d-spin-cw { animation-name: swayCW; animation-iteration-count: infinite; animation-timing-function: linear; }
+      .d-spin-ccw { animation-name: swayCCW; animation-iteration-count: infinite; animation-timing-function: linear; }
+
+      .sp { animation: twinkle 2.8s ease-in-out infinite; }
+      .aura { animation: auraPulse 4.6s ease-in-out infinite; }
+      .paw-1 { animation: pawGlow 4.2s ease-in-out infinite; }
+      .paw-2 { animation: pawGlow 4.2s ease-in-out -1.9s infinite; }
+
+      .b1 { animation: eq1 1.45s ease-in-out infinite; }
+      .b2 { animation: eq2 1.25s ease-in-out -0.2s infinite; }
+      .b3 { animation: eq3 1.55s ease-in-out -0.5s infinite; }
+      .b4 { animation: eq4 1.18s ease-in-out -0.8s infinite; }
+      .b5 { animation: eq5 1.38s ease-in-out -0.35s infinite; }
+
+      .title-main {
+        font-family: 'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif;
+        font-weight: 800;
+        letter-spacing: 6px;
+        animation: titleShimmer 3.8s ease-in-out infinite;
+      }
+      .subtitle {
+        font-family: 'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif;
+        font-weight: 600;
+        letter-spacing: 3.2px;
+      }
+      .tagline {
+        font-family: 'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif;
+        font-weight: 500;
+        letter-spacing: 0.5px;
+      }
+    ]]></style>
+
+    <!-- Background Gradients -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090314"/>
+      <stop offset="48%" stop-color="#180734"/>
+      <stop offset="100%" stop-color="#0c041b"/>
+    </linearGradient>
+
+    <radialGradient id="nebulaL" cx="18%" cy="22%" r="55%">
+      <stop offset="0%" stop-color="#9333ea" stop-opacity="0.48"/>
+      <stop offset="55%" stop-color="#6b21a8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#090314" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="nebulaR" cx="84%" cy="74%" r="52%">
+      <stop offset="0%" stop-color="#d946ef" stop-opacity="0.38"/>
+      <stop offset="55%" stop-color="#7e22ce" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#090314" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="centerGlow" cx="50%" cy="44%" r="42%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.36"/>
+      <stop offset="60%" stop-color="#7c3aed" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#090314" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a855f7"/>
+      <stop offset="35%" stop-color="#e879f9"/>
+      <stop offset="70%" stop-color="#9333ea"/>
+      <stop offset="100%" stop-color="#f472b6"/>
+    </linearGradient>
+
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f5d0fe"/>
+      <stop offset="30%" stop-color="#ffffff"/>
+      <stop offset="68%" stop-color="#e9d5ff"/>
+      <stop offset="100%" stop-color="#f9a8d4"/>
+    </linearGradient>
+
+    <linearGradient id="audioGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6d28d9"/>
+      <stop offset="28%" stop-color="#a855f7"/>
+      <stop offset="55%" stop-color="#d946ef"/>
+      <stop offset="80%" stop-color="#ec4899"/>
+      <stop offset="100%" stop-color="#f472b6"/>
+    </linearGradient>
+
+    <linearGradient id="barVertV" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#6d28d9"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+    <linearGradient id="barVertM" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#9333ea"/>
+      <stop offset="100%" stop-color="#e879f9"/>
+    </linearGradient>
+    <linearGradient id="barVertP" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#c026d3"/>
+      <stop offset="100%" stop-color="#f472b6"/>
+    </linearGradient>
+
+    <linearGradient id="diamondFill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.68"/>
+      <stop offset="45%" stop-color="#e9d5ff" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.24"/>
+    </linearGradient>
+
+    <linearGradient id="diamondPink" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.72"/>
+      <stop offset="50%" stop-color="#f5d0fe" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#ec4899" stop-opacity="0.25"/>
+    </linearGradient>
+
+    <linearGradient id="pillBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2e1065" stop-opacity="0.66"/>
+      <stop offset="50%" stop-color="#4a1474" stop-opacity="0.66"/>
+      <stop offset="100%" stop-color="#2e1065" stop-opacity="0.66"/>
+    </linearGradient>
+
+    <!-- Soft Glow Filters -->
+    <filter id="neonGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="softBloom" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="9" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="borderGlow" x="-6%" y="-12%" width="112%" height="124%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <!-- Clip Path for Banner Card -->
+    <clipPath id="cardClip">
+      <rect x="6" y="6" width="888" height="288" rx="20" ry="20"/>
+    </clipPath>
+
+    <!-- Reusable Faceted Diamond (centered at 0,0) -->
+    <g id="diamond">
+      <circle cx="0" cy="0" r="14" fill="#c084fc" fill-opacity="0.16"/>
+      <polygon points="-7,-10 7,-10 13,-3 0,13 -13,-3" fill="url(#diamondFill)" stroke="#f3e8ff" stroke-width="1.25" stroke-linejoin="round"/>
+      <polyline points="-13,-3 13,-3" fill="none" stroke="#ffffff" stroke-opacity="0.9" stroke-width="1"/>
+      <polyline points="-7,-10 -4,-3 0,13 4,-3 7,-10" fill="none" stroke="#f5d0fe" stroke-opacity="0.88" stroke-width="0.95"/>
+      <line x1="-4" y1="-3" x2="4" y2="-3" stroke="#ffffff" stroke-width="1"/>
+      <circle cx="-5" cy="-6" r="1.3" fill="#ffffff"/>
+    </g>
+
+    <g id="diamondRose">
+      <circle cx="0" cy="0" r="14" fill="#ec4899" fill-opacity="0.18"/>
+      <polygon points="-7,-10 7,-10 13,-3 0,13 -13,-3" fill="url(#diamondPink)" stroke="#fbcfe8" stroke-width="1.25" stroke-linejoin="round"/>
+      <polyline points="-13,-3 13,-3" fill="none" stroke="#ffffff" stroke-opacity="0.9" stroke-width="1"/>
+      <polyline points="-7,-10 -4,-3 0,13 4,-3 7,-10" fill="none" stroke="#f9a8d4" stroke-opacity="0.88" stroke-width="0.95"/>
+      <circle cx="-5" cy="-6" r="1.3" fill="#ffffff"/>
+    </g>
+
+    <!-- Reusable 4-point Sparkle Star (centered at 0,0) -->
+    <g id="sparkle">
+      <circle cx="0" cy="0" r="7" fill="#e879f9" fill-opacity="0.22"/>
+      <path d="M0,-9 C0.9,-2.2 2.2,-0.9 9,0 C2.2,0.9 0.9,2.2 0,9 C-0.9,2.2 -2.2,0.9 -9,0 C-2.2,-0.9 -0.9,-2.2 0,-9 Z" fill="#ffffff"/>
+    </g>
+
+    <!-- Reusable Cute Paw Print (centered at 0,0) -->
+    <g id="paw">
+      <ellipse cx="0" cy="4" rx="7.5" ry="6" fill="#c084fc"/>
+      <ellipse cx="-8.5" cy="-3.5" rx="3.2" ry="4.2" transform="rotate(-22 -8.5 -3.5)" fill="#c084fc"/>
+      <ellipse cx="-3" cy="-7.5" rx="3.1" ry="4.3" transform="rotate(-8 -3 -7.5)" fill="#c084fc"/>
+      <ellipse cx="3" cy="-7.5" rx="3.1" ry="4.3" transform="rotate(8 3 -7.5)" fill="#c084fc"/>
+      <ellipse cx="8.5" cy="-3.5" rx="3.2" ry="4.2" transform="rotate(22 8.5 -3.5)" fill="#c084fc"/>
+    </g>
+  </defs>
+
+  <!-- Clipped Banner Interior -->
+  <g clip-path="url(#cardClip)">
+    <rect x="6" y="6" width="888" height="288" fill="url(#bgGrad)"/>
+    <rect x="6" y="6" width="888" height="288" fill="url(#nebulaL)" class="aura"/>
+    <rect x="6" y="6" width="888" height="288" fill="url(#nebulaR)" class="aura"/>
+    <rect x="6" y="6" width="888" height="288" fill="url(#centerGlow)"/>
+
+    <!-- Subtle Glass Prism Light Beams -->
+    <polygon points="80,6 230,6 110,294 0,294" fill="#a855f7" fill-opacity="0.048"/>
+    <polygon points="640,6 760,6 880,294 740,294" fill="#ec4899" fill-opacity="0.048"/>
+    <polygon points="360,6 540,6 470,294 290,294" fill="#c084fc" fill-opacity="0.036"/>
+
+    <!-- Subtle Glowing Purple Paws (nod to AudioLink UI top-right) -->
+    <g transform="translate(812, 54) rotate(-14) scale(1.05)" filter="url(#neonGlow)">
+      <use href="#paw" class="paw-1"/>
+    </g>
+    <g transform="translate(848, 82) rotate(12) scale(0.76)" filter="url(#neonGlow)">
+      <use href="#paw" class="paw-2"/>
+    </g>
+
+    <!-- ═══════════════ LAYER 1: BACK FALLING DIAMONDS ═══════════════ -->
+    <g transform="translate(75, 0)">
+      <g class="d-fall" style="animation-name: fallSlow; animation-duration: 11.5s; animation-delay: -2.1s;">
+        <g class="d-spin-cw" style="animation-duration: 7.2s;"><use href="#diamond" transform="scale(0.68)"/></g>
+      </g>
+    </g>
+    <g transform="translate(215, 0)">
+      <g class="d-fall" style="animation-name: fallSlow; animation-duration: 12.8s; animation-delay: -7.4s;">
+        <g class="d-spin-ccw" style="animation-duration: 8.5s;"><use href="#diamondRose" transform="scale(0.62)"/></g>
+      </g>
+    </g>
+    <g transform="translate(390, 0)">
+      <g class="d-fall" style="animation-name: fallSlow; animation-duration: 13.4s; animation-delay: -4.2s;">
+        <g class="d-spin-cw" style="animation-duration: 9.1s;"><use href="#diamond" transform="scale(0.55)"/></g>
+      </g>
+    </g>
+    <g transform="translate(565, 0)">
+      <g class="d-fall" style="animation-name: fallSlow; animation-duration: 11.9s; animation-delay: -9.3s;">
+        <g class="d-spin-ccw" style="animation-duration: 7.8s;"><use href="#diamond" transform="scale(0.6)"/></g>
+      </g>
+    </g>
+    <g transform="translate(735, 0)">
+      <g class="d-fall" style="animation-name: fallSlow; animation-duration: 12.2s; animation-delay: -1.5s;">
+        <g class="d-spin-cw" style="animation-duration: 8.1s;"><use href="#diamondRose" transform="scale(0.65)"/></g>
+      </g>
+    </g>
+
+    <!-- ═══════════════ LAYER 2: MID & HERO FALLING DIAMONDS ═══════════════ -->
+    <g transform="translate(128, 0)">
+      <g class="d-fall" style="animation-name: fallMid; animation-duration: 8.4s; animation-delay: -5.2s;">
+        <g class="d-spin-ccw" style="animation-duration: 5.8s;"><use href="#diamond" transform="scale(1.05)"/></g>
+      </g>
+    </g>
+    <g transform="translate(282, 0)">
+      <g class="d-fall" style="animation-name: fallMid; animation-duration: 9.2s; animation-delay: -1.4s;">
+        <g class="d-spin-cw" style="animation-duration: 6.4s;"><use href="#diamondRose" transform="scale(0.92)"/></g>
+      </g>
+    </g>
+    <g transform="translate(468, 0)">
+      <g class="d-fall" style="animation-name: fallFast; animation-duration: 7.8s; animation-delay: -3.7s;">
+        <g class="d-spin-ccw" style="animation-duration: 5.2s;"><use href="#diamond" transform="scale(0.82)"/></g>
+      </g>
+    </g>
+    <g transform="translate(642, 0)">
+      <g class="d-fall" style="animation-name: fallMid; animation-duration: 8.9s; animation-delay: -6.1s;">
+        <g class="d-spin-cw" style="animation-duration: 6.1s;"><use href="#diamond" transform="scale(1.08)"/></g>
+      </g>
+    </g>
+    <g transform="translate(788, 0)">
+      <g class="d-fall" style="animation-name: fallMid; animation-duration: 8.1s; animation-delay: -2.9s;">
+        <g class="d-spin-ccw" style="animation-duration: 5.5s;"><use href="#diamondRose" transform="scale(0.96)"/></g>
+      </g>
+    </g>
+    <g transform="translate(42, 0)">
+      <g class="d-fall" style="animation-name: fallFast; animation-duration: 7.4s; animation-delay: -0.9s;">
+        <g class="d-spin-cw" style="animation-duration: 4.9s;"><use href="#diamondRose" transform="scale(0.78)"/></g>
+      </g>
+    </g>
+    <g transform="translate(856, 0)">
+      <g class="d-fall" style="animation-name: fallFast; animation-duration: 7.9s; animation-delay: -4.8s;">
+        <g class="d-spin-ccw" style="animation-duration: 5.3s;"><use href="#diamond" transform="scale(0.84)"/></g>
+      </g>
+    </g>
+
+    <!-- ═══════════════ TWINKLING 4-POINT SPARKLES ═══════════════ -->
+    <g transform="translate(96, 74) scale(1.0)"><use href="#sparkle" class="sp" style="animation-duration: 2.4s; animation-delay: -0.3s;"/></g>
+    <g transform="translate(178, 188) scale(0.75)"><use href="#sparkle" class="sp" style="animation-duration: 3.1s; animation-delay: -1.4s;"/></g>
+    <g transform="translate(245, 56) scale(0.9)"><use href="#sparkle" class="sp" style="animation-duration: 2.7s; animation-delay: -0.8s;"/></g>
+    <g transform="translate(310, 224) scale(0.65)"><use href="#sparkle" class="sp" style="animation-duration: 2.3s; animation-delay: -1.9s;"/></g>
+    <g transform="translate(595, 58) scale(0.82)"><use href="#sparkle" class="sp" style="animation-duration: 2.9s; animation-delay: -0.6s;"/></g>
+    <g transform="translate(682, 195) scale(1.05)"><use href="#sparkle" class="sp" style="animation-duration: 2.5s; animation-delay: -1.2s;"/></g>
+    <g transform="translate(758, 128) scale(0.72)"><use href="#sparkle" class="sp" style="animation-duration: 3.3s; animation-delay: -2.1s;"/></g>
+    <g transform="translate(830, 215) scale(0.85)"><use href="#sparkle" class="sp" style="animation-duration: 2.6s; animation-delay: -0.4s;"/></g>
+    <g transform="translate(58, 228) scale(0.7)"><use href="#sparkle" class="sp" style="animation-duration: 3.0s; animation-delay: -1.7s;"/></g>
+    <g transform="translate(450, 38) scale(0.78)"><use href="#sparkle" class="sp" style="animation-duration: 2.8s; animation-delay: -1.1s;"/></g>
+
+    <!-- ═══════════════ HERO TYPOGRAPHY & CENTERPIECE ═══════════════ -->
+    <ellipse cx="450" cy="126" rx="258" ry="64" fill="#0d031e" fill-opacity="0.58"/>
+
+    <!-- Flanking glowing mini diamonds near name -->
+    <g transform="translate(248, 114) scale(0.95)" filter="url(#neonGlow)">
+      <use href="#diamond"/>
+    </g>
+    <g transform="translate(652, 114) scale(0.95)" filter="url(#neonGlow)">
+      <use href="#diamondRose"/>
+    </g>
+
+    <!-- Main Glowing Name -->
+    <text x="450" y="130" text-anchor="middle" font-size="64" fill="#c026d3" fill-opacity="0.52" filter="url(#softBloom)" class="title-main">ω I Ł Ł I</text>
+    <text x="450" y="130" text-anchor="middle" font-size="64" fill="url(#titleGrad)" filter="url(#neonGlow)" class="title-main">ω I Ł Ł I</text>
+
+    <!-- Subtitle -->
+    <text x="450" y="168" text-anchor="middle" font-size="13.5" fill="#e9d5ff" class="subtitle">ANIMATOR  ✦  VRCHAT CREATOR  ✦  VFX &amp; SHADERS  ✦  UNITY TOOLS</text>
+
+    <!-- Translucent Glass Tagline Pill -->
+    <rect x="200" y="186" width="500" height="32" rx="16" fill="url(#pillBg)" stroke="#c084fc" stroke-opacity="0.52" stroke-width="1"/>
+    <text x="450" y="206.5" text-anchor="middle" font-size="13" fill="#f5d0fe" class="tagline">✦  Custom Avatars · Smooth Motion · AudioLink Visuals · Kawaii Studio  ✦</text>
+
+    <!-- ═══════════════ AUDIOLINK STYLE ANIMATED NEON EQUALIZER (origin-safe) ═══════════════ -->
+    <g opacity="0.9">
+      <rect x="90" y="274" width="720" height="3" rx="1.5" fill="url(#audioGrad)" filter="url(#neonGlow)"/>
+      <g transform="translate(114, 272)"><rect class="b1" x="0" y="-26" width="12" height="26" rx="3" fill="url(#barVertV)"/></g>
+      <g transform="translate(136, 272)"><rect class="b2" x="0" y="-30" width="12" height="30" rx="3" fill="url(#barVertV)"/></g>
+      <g transform="translate(158, 272)"><rect class="b3" x="0" y="-24" width="12" height="24" rx="3" fill="url(#barVertV)"/></g>
+      <g transform="translate(180, 272)"><rect class="b4" x="0" y="-34" width="12" height="34" rx="3" fill="url(#barVertV)"/></g>
+      <g transform="translate(202, 272)"><rect class="b5" x="0" y="-28" width="12" height="28" rx="3" fill="url(#barVertV)"/></g>
+      <g transform="translate(224, 272)"><rect class="b2" x="0" y="-32" width="12" height="32" rx="3" fill="url(#barVertV)"/></g>
+      <g transform="translate(246, 272)"><rect class="b1" x="0" y="-25" width="12" height="25" rx="3" fill="url(#barVertV)"/></g>
+      <g transform="translate(268, 272)"><rect class="b4" x="0" y="-36" width="12" height="36" rx="3" fill="url(#barVertV)"/></g>
+      <g transform="translate(290, 272)"><rect class="b3" x="0" y="-28" width="12" height="28" rx="3" fill="url(#barVertV)"/></g>
+      <g transform="translate(312, 272)"><rect class="b5" x="0" y="-32" width="12" height="32" rx="3" fill="url(#barVertM)"/></g>
+      <g transform="translate(334, 272)"><rect class="b1" x="0" y="-26" width="12" height="26" rx="3" fill="url(#barVertM)"/></g>
+      <g transform="translate(356, 272)"><rect class="b4" x="0" y="-35" width="12" height="35" rx="3" fill="url(#barVertM)"/></g>
+      <g transform="translate(378, 272)"><rect class="b2" x="0" y="-30" width="12" height="30" rx="3" fill="url(#barVertM)"/></g>
+      <g transform="translate(400, 272)"><rect class="b5" x="0" y="-34" width="12" height="34" rx="3" fill="url(#barVertM)"/></g>
+      <g transform="translate(422, 272)"><rect class="b3" x="0" y="-27" width="12" height="27" rx="3" fill="url(#barVertM)"/></g>
+      <g transform="translate(444, 272)"><rect class="b4" x="0" y="-38" width="12" height="38" rx="3" fill="url(#barVertM)"/></g>
+      <g transform="translate(466, 272)"><rect class="b1" x="0" y="-29" width="12" height="29" rx="3" fill="url(#barVertM)"/></g>
+      <g transform="translate(488, 272)"><rect class="b2" x="0" y="-34" width="12" height="34" rx="3" fill="url(#barVertM)"/></g>
+      <g transform="translate(510, 272)"><rect class="b5" x="0" y="-27" width="12" height="27" rx="3" fill="url(#barVertM)"/></g>
+      <g transform="translate(532, 272)"><rect class="b3" x="0" y="-35" width="12" height="35" rx="3" fill="url(#barVertM)"/></g>
+      <g transform="translate(554, 272)"><rect class="b1" x="0" y="-28" width="12" height="28" rx="3" fill="url(#barVertM)"/></g>
+      <g transform="translate(576, 272)"><rect class="b4" x="0" y="-32" width="12" height="32" rx="3" fill="url(#barVertP)"/></g>
+      <g transform="translate(598, 272)"><rect class="b2" x="0" y="-26" width="12" height="26" rx="3" fill="url(#barVertP)"/></g>
+      <g transform="translate(620, 272)"><rect class="b5" x="0" y="-36" width="12" height="36" rx="3" fill="url(#barVertP)"/></g>
+      <g transform="translate(642, 272)"><rect class="b3" x="0" y="-28" width="12" height="28" rx="3" fill="url(#barVertP)"/></g>
+      <g transform="translate(664, 272)"><rect class="b1" x="0" y="-33" width="12" height="33" rx="3" fill="url(#barVertP)"/></g>
+      <g transform="translate(686, 272)"><rect class="b4" x="0" y="-27" width="12" height="27" rx="3" fill="url(#barVertP)"/></g>
+      <g transform="translate(708, 272)"><rect class="b2" x="0" y="-32" width="12" height="32" rx="3" fill="url(#barVertP)"/></g>
+      <g transform="translate(730, 272)"><rect class="b5" x="0" y="-26" width="12" height="26" rx="3" fill="url(#barVertP)"/></g>
+      <g transform="translate(752, 272)"><rect class="b3" x="0" y="-30" width="12" height="30" rx="3" fill="url(#barVertP)"/></g>
+      <g transform="translate(774, 272)"><rect class="b1" x="0" y="-24" width="12" height="24" rx="3" fill="url(#barVertP)"/></g>
+    </g>
+  </g>
+
+  <!-- Outer Glowing Neon Violet Border Frame -->
+  <rect x="6" y="6" width="888" height="288" rx="20" ry="20" fill="none" stroke="url(#borderGrad)" stroke-width="2.2" filter="url(#borderGlow)"/>
+  <rect x="11" y="11" width="878" height="278" rx="16" ry="16" fill="none" stroke="#e9d5ff" stroke-opacity="0.16" stroke-width="1"/>
+</svg>
