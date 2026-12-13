@@ -168,7 +168,15 @@
 
     <!-- Soft Glow Filters -->
     <filter id="neonGlow" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="4.5" result="blur"/>
+      <feGaussianBlur stdDeviation="2.2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="titleCrisp" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="1.4" result="blur"/>
       <feMerge>
         <feMergeNode in="blur"/>
         <feMergeNode in="SourceGraphic"/>
@@ -176,7 +184,7 @@
     </filter>
 
     <filter id="softBloom" x="-40%" y="-40%" width="180%" height="180%">
-      <feGaussianBlur stdDeviation="9" result="blur"/>
+      <feGaussianBlur stdDeviation="8" result="blur"/>
       <feMerge>
         <feMergeNode in="blur"/>
         <feMergeNode in="SourceGraphic"/>
@@ -338,8 +346,8 @@
     </g>
 
     <!-- Main Glowing Name -->
-    <text x="450" y="130" text-anchor="middle" font-size="64" fill="#c026d3" fill-opacity="0.52" filter="url(#softBloom)" class="title-main">ω I Ł Ł I</text>
-    <text x="450" y="130" text-anchor="middle" font-size="64" fill="url(#titleGrad)" filter="url(#neonGlow)" class="title-main">ω I Ł Ł I</text>
+    <text x="450" y="130" text-anchor="middle" font-size="64" fill="#c026d3" fill-opacity="0.58" filter="url(#softBloom)" class="title-main">ω I Ł Ł I</text>
+    <text x="450" y="130" text-anchor="middle" font-size="64" fill="url(#titleGrad)" filter="url(#titleCrisp)" class="title-main">ω I Ł Ł I</text>
 
     <!-- Subtitle -->
     <text x="450" y="168" text-anchor="middle" font-size="13.5" fill="#e9d5ff" class="subtitle">ANIMATOR  ✦  VRCHAT CREATOR  ✦  VFX &amp; SHADERS  ✦  UNITY TOOLS</text>

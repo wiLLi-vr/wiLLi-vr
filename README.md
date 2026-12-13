@@ -20,13 +20,11 @@
 &nbsp;
 <a href="https://www.youtube.com/@meewe-o"><img src="https://img.shields.io/badge/YouTube-9333ea?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
 &nbsp;
-<a href="https://x.com/Meewevr"><img src="https://img.shields.io/badge/X-7c3aed?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+<a href="https://x.com/Meewevr"><img src="https://img.shields.io/badge/%20-7c3aed?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
 &nbsp;
-<a href="https://vrchat.com/home/group/grp_9bc52e84-9d18-4239-b6c9-7d656e292fbf"><img src="https://img.shields.io/badge/VRChat_Group-a855f7?style=for-the-badge&logo=vrchat&logoColor=white" alt="VRChat Group" /></a>
+<a href="https://vrchat.com/home/group/grp_9bc52e84-9d18-4239-b6c9-7d656e292fbf"><img src="https://img.shields.io/badge/%E2%9C%A6_VRChat-a855f7?style=for-the-badge" alt="VRChat Group" /></a>
 &nbsp;
 <a href="https://github.com/kawaiistudio/KSUnityTools"><img src="https://img.shields.io/badge/Kawaii_Studio-6d28d9?style=for-the-badge&logo=github&logoColor=white" alt="Kawaii Studio" /></a>
-
-<br/><br/>
 
 <img width="100%" src="./assets/footer.svg" alt="ω I Ł Ł I" />
 
